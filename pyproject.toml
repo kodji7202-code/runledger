@@ -37,7 +37,7 @@ server = [
 ]
 saml = ["python3-saml>=1.16,<2"]
 dev = [
-    "pytest>=8,<9",
+    "pytest>=8,<10",
     "coverage>=7.6,<8",
     "ruff>=0.8,<1",
     # 1.18 dropped support for checking python_version=3.9, which remains a supported runtime.
